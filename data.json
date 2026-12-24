@@ -1,0 +1,1560 @@
+{
+  "catalogs": [
+    {
+      "id": "arabic-movies",
+      "type": "movie",
+      "name": "أفلام عربية",
+      "items": [
+        {
+          "id": "tt0081059",
+          "type": "movie",
+          "name": "Lion of the Desert",
+          "poster": "https://images.metahub.space/poster/small/tt0081059/img",
+          "background": "https://images.metahub.space/background/medium/tt0081059/img",
+          "releaseInfo": "1980",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0051390",
+          "type": "movie",
+          "name": "Cairo Station",
+          "poster": "https://images.metahub.space/poster/small/tt0051390/img",
+          "background": "https://images.metahub.space/background/medium/tt0051390/img",
+          "releaseInfo": "1958",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0077751",
+          "type": "movie",
+          "name": "Alexandria... Why?",
+          "poster": "https://images.metahub.space/poster/small/tt0077751/img",
+          "background": "https://images.metahub.space/background/medium/tt0077751/img",
+          "releaseInfo": "1979",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0445620",
+          "type": "movie",
+          "name": "Paradise Now",
+          "poster": "https://images.metahub.space/poster/small/tt0445620/img",
+          "background": "https://images.metahub.space/background/medium/tt0445620/img",
+          "releaseInfo": "2005",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt2258858",
+          "type": "movie",
+          "name": "Wadjda",
+          "poster": "https://images.metahub.space/poster/small/tt2258858/img",
+          "background": "https://images.metahub.space/background/medium/tt2258858/img",
+          "releaseInfo": "2012",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt8267604",
+          "type": "movie",
+          "name": "Capernaum",
+          "poster": "https://images.metahub.space/poster/small/tt8267604/img",
+          "background": "https://images.metahub.space/background/medium/tt8267604/img",
+          "releaseInfo": "2018",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt1032856",
+          "type": "movie",
+          "name": "The Band's Visit",
+          "poster": "https://images.metahub.space/poster/small/tt1032856/img",
+          "background": "https://images.metahub.space/background/medium/tt1032856/img",
+          "releaseInfo": "2007",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt5424898",
+          "type": "movie",
+          "name": "In the Last Days of the City",
+          "poster": "https://images.metahub.space/poster/small/tt5424898/img",
+          "background": "https://images.metahub.space/background/medium/tt5424898/img",
+          "releaseInfo": "2016",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt6953076",
+          "type": "movie",
+          "name": "Sheikh Jackson",
+          "poster": "https://images.metahub.space/poster/small/tt6953076/img",
+          "background": "https://images.metahub.space/background/medium/tt6953076/img",
+          "releaseInfo": "2017",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt10077998",
+          "type": "movie",
+          "name": "The Unknown Saint",
+          "poster": "https://images.metahub.space/poster/small/tt10077998/img",
+          "background": "https://images.metahub.space/background/medium/tt10077998/img",
+          "releaseInfo": "2019",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0074896",
+          "type": "movie",
+          "name": "The Message",
+          "poster": "https://images.metahub.space/poster/small/tt0074896/img",
+          "background": "https://images.metahub.space/background/medium/tt0074896/img",
+          "releaseInfo": "1977",
+          "imdbRating": "8.1",
+          "description": "Historical fresco recounting the life and times of the Prophet Mohammed, the last of the Abrahamic religion, in the sense that, according to Islam, he completed and sealed the monotheistic revelation made to Abraham.",
+          "genres": [
+            "Biography",
+            "Drama",
+            "History"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arabic-series",
+      "type": "series",
+      "name": "مسلسلات عربية",
+      "items": [
+        {
+          "id": "tt7035576",
+          "type": "series",
+          "name": "Al Hayba",
+          "poster": "https://images.metahub.space/poster/small/tt7035576/img",
+          "background": "https://images.metahub.space/background/medium/tt7035576/img",
+          "releaseInfo": "2017",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt12432642",
+          "type": "series",
+          "name": "Finding Ola",
+          "poster": "https://images.metahub.space/poster/small/tt12432642/img",
+          "background": "https://images.metahub.space/background/medium/tt12432642/img",
+          "releaseInfo": "2022",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt11874140",
+          "type": "series",
+          "name": "Blood Oath",
+          "poster": "https://images.metahub.space/poster/small/tt11874140/img",
+          "background": "https://images.metahub.space/background/medium/tt11874140/img",
+          "releaseInfo": "2020",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt4195264",
+          "type": "series",
+          "name": "Five Brothers",
+          "poster": "https://images.metahub.space/poster/small/tt4195264/img",
+          "background": "https://images.metahub.space/background/medium/tt4195264/img",
+          "releaseInfo": "2015",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt7046200",
+          "type": "series",
+          "name": "Haza Al Masaa: Later Tonight",
+          "poster": "https://images.metahub.space/poster/small/tt7046200/img",
+          "background": "https://images.metahub.space/background/medium/tt7046200/img",
+          "releaseInfo": "2017",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt6221482",
+          "type": "series",
+          "name": "Nelly and Sherihan",
+          "poster": "https://images.metahub.space/poster/small/tt6221482/img",
+          "background": "https://images.metahub.space/background/medium/tt6221482/img",
+          "releaseInfo": "2016",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        }
+      ]
+    },
+    {
+      "id": "ramadan-series",
+      "type": "series",
+      "name": "مسلسلات رمضان",
+      "items": [
+        {
+          "id": "tt7035576",
+          "type": "series",
+          "name": "Al Hayba",
+          "poster": "https://images.metahub.space/poster/small/tt7035576/img",
+          "background": "https://images.metahub.space/background/medium/tt7035576/img",
+          "releaseInfo": "2017",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt7046200",
+          "type": "series",
+          "name": "Haza Al Masaa: Later Tonight",
+          "poster": "https://images.metahub.space/poster/small/tt7046200/img",
+          "background": "https://images.metahub.space/background/medium/tt7046200/img",
+          "releaseInfo": "2017",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt6221482",
+          "type": "series",
+          "name": "Nelly and Sherihan",
+          "poster": "https://images.metahub.space/poster/small/tt6221482/img",
+          "background": "https://images.metahub.space/background/medium/tt6221482/img",
+          "releaseInfo": "2016",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt10312958",
+          "type": "series",
+          "name": "The Writer",
+          "poster": "https://images.metahub.space/poster/small/tt10312958/img",
+          "background": "https://images.metahub.space/background/medium/tt10312958/img",
+          "releaseInfo": "2019",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        }
+      ]
+    },
+    {
+      "id": "turkish-dubbed",
+      "type": "series",
+      "name": "مسلسلات تركية مدبلجة",
+      "items": [
+        {
+          "id": "tt4320258",
+          "type": "series",
+          "name": "Resurrection: Ertugrul",
+          "poster": "https://images.metahub.space/poster/small/tt4320258/img",
+          "background": "https://images.metahub.space/background/medium/tt4320258/img",
+          "releaseInfo": "2014",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt1848220",
+          "type": "series",
+          "name": "The Magnificent Century",
+          "poster": "https://images.metahub.space/poster/small/tt1848220/img",
+          "background": "https://images.metahub.space/background/medium/tt1848220/img",
+          "releaseInfo": "2011",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt5133998",
+          "type": "series",
+          "name": "Endless Love",
+          "poster": "https://images.metahub.space/poster/small/tt5133998/img",
+          "background": "https://images.metahub.space/background/medium/tt5133998/img",
+          "releaseInfo": "2015",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt7431994",
+          "type": "series",
+          "name": "The Pit",
+          "poster": "https://images.metahub.space/poster/small/tt7431994/img",
+          "background": "https://images.metahub.space/background/medium/tt7431994/img",
+          "releaseInfo": "2017",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt7668518",
+          "type": "series",
+          "name": "The Protector",
+          "poster": "https://images.metahub.space/poster/small/tt7668518/img",
+          "background": "https://images.metahub.space/background/medium/tt7668518/img",
+          "releaseInfo": "2018",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt11301642",
+          "type": "series",
+          "name": "Ethos",
+          "poster": "https://images.metahub.space/poster/small/tt11301642/img",
+          "background": "https://images.metahub.space/background/medium/tt11301642/img",
+          "releaseInfo": "2020",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt11961378",
+          "type": "series",
+          "name": "Fatma",
+          "poster": "https://images.metahub.space/poster/small/tt11961378/img",
+          "background": "https://images.metahub.space/background/medium/tt11961378/img",
+          "releaseInfo": "2021",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        }
+      ]
+    },
+    {
+      "id": "anime",
+      "type": "series",
+      "name": "أنمي",
+      "items": [
+        {
+          "id": "tt2560140",
+          "type": "series",
+          "name": "Attack on Titan",
+          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
+          "background": "https://images.metahub.space/background/medium/tt2560140/img",
+          "releaseInfo": "2013",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0877057",
+          "type": "series",
+          "name": "Death Note",
+          "poster": "https://images.metahub.space/poster/small/tt0877057/img",
+          "background": "https://images.metahub.space/background/medium/tt0877057/img",
+          "releaseInfo": "2006",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt1355642",
+          "type": "series",
+          "name": "Fullmetal Alchemist: Brotherhood",
+          "poster": "https://images.metahub.space/poster/small/tt1355642/img",
+          "background": "https://images.metahub.space/background/medium/tt1355642/img",
+          "releaseInfo": "2009",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0409591",
+          "type": "series",
+          "name": "Naruto",
+          "poster": "https://images.metahub.space/poster/small/tt0409591/img",
+          "background": "https://images.metahub.space/background/medium/tt0409591/img",
+          "releaseInfo": "2002",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt12343534",
+          "type": "series",
+          "name": "Jujutsu Kaisen",
+          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
+          "background": "https://images.metahub.space/background/medium/tt12343534/img",
+          "releaseInfo": "2020",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0105968",
+          "type": "series",
+          "name": "Case Closed",
+          "poster": "https://images.metahub.space/poster/small/tt0105968/img",
+          "background": "https://images.metahub.space/background/medium/tt0105968/img",
+          "releaseInfo": "1993",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0213338",
+          "type": "series",
+          "name": "Cowboy Bebop",
+          "poster": "https://images.metahub.space/poster/small/tt0213338/img",
+          "background": "https://images.metahub.space/background/medium/tt0213338/img",
+          "releaseInfo": "1998",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt1910272",
+          "type": "series",
+          "name": "Steins; Gate",
+          "poster": "https://images.metahub.space/poster/small/tt1910272/img",
+          "background": "https://images.metahub.space/background/medium/tt1910272/img",
+          "releaseInfo": "2011",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt2098220",
+          "type": "series",
+          "name": "Hunter X Hunter",
+          "poster": "https://images.metahub.space/poster/small/tt2098220/img",
+          "background": "https://images.metahub.space/background/medium/tt2098220/img",
+          "releaseInfo": "2011",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0388629",
+          "type": "series",
+          "name": "One Piece",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "background": "https://images.metahub.space/background/medium/tt0388629/img",
+          "releaseInfo": "1999–",
+          "imdbRating": "9.0",
+          "description": "A spirited young pirate sets sail with a growing crew in search of the legendary One Piece, facing dangerous seas and powerful rivals on his quest to become King of the Pirates.",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ]
+        },
+        {
+          "id": "tt9335498",
+          "type": "series",
+          "name": "Demon Slayer: Kimetsu no Yaiba",
+          "poster": "https://images.metahub.space/poster/small/tt9335498/img",
+          "background": "https://images.metahub.space/background/medium/tt9335498/img",
+          "releaseInfo": "2019–2024",
+          "imdbRating": "8.5",
+          "description": "A family is attacked by demons and only two members survive - Tanjiro and his sister Nezuko, who is turning into a demon slowly. Tanjiro sets out to become a demon slayer to avenge his family and cure his sister.",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asian-series",
+      "type": "series",
+      "name": "مسلسلات آسيوية",
+      "items": [
+        {
+          "id": "tt10919420",
+          "type": "series",
+          "name": "Squid Game",
+          "poster": "https://images.metahub.space/poster/small/tt10919420/img",
+          "background": "https://images.metahub.space/background/medium/tt10919420/img",
+          "releaseInfo": "2021",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt7923710",
+          "type": "series",
+          "name": "My Mister",
+          "poster": "https://images.metahub.space/poster/small/tt7923710/img",
+          "background": "https://images.metahub.space/background/medium/tt7923710/img",
+          "releaseInfo": "2018",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt20869502",
+          "type": "series",
+          "name": "Extraordinary Attorney Woo",
+          "poster": "https://images.metahub.space/poster/small/tt20869502/img",
+          "background": "https://images.metahub.space/background/medium/tt20869502/img",
+          "releaseInfo": "2022",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt13433812",
+          "type": "series",
+          "name": "Vincenzo",
+          "poster": "https://images.metahub.space/poster/small/tt13433812/img",
+          "background": "https://images.metahub.space/background/medium/tt13433812/img",
+          "releaseInfo": "2021",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt11239552",
+          "type": "series",
+          "name": "Itaewon Class",
+          "poster": "https://images.metahub.space/poster/small/tt11239552/img",
+          "background": "https://images.metahub.space/background/medium/tt11239552/img",
+          "releaseInfo": "2020",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt11769304",
+          "type": "series",
+          "name": "Hospital Playlist",
+          "poster": "https://images.metahub.space/poster/small/tt11769304/img",
+          "background": "https://images.metahub.space/background/medium/tt11769304/img",
+          "releaseInfo": "2020",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt10850932",
+          "type": "series",
+          "name": "Crash Landing on You",
+          "poster": "https://images.metahub.space/poster/small/tt10850932/img",
+          "background": "https://images.metahub.space/background/medium/tt10850932/img",
+          "releaseInfo": "2019–2020",
+          "imdbRating": "8.7",
+          "description": "The absolute top secret love story of a chaebol heiress who made an emergency landing in North Korea because of a paragliding accident and a North Korean special officer who falls in love with her and who is hiding and protecting ...",
+          "genres": [
+            "Adventure",
+            "Comedy",
+            "Drama"
+          ]
+        },
+        {
+          "id": "tt10795658",
+          "type": "series",
+          "name": "Alice in Borderland",
+          "poster": "https://images.metahub.space/poster/small/tt10795658/img",
+          "background": "https://images.metahub.space/background/medium/tt10795658/img",
+          "releaseInfo": "2020–2025",
+          "imdbRating": "7.8",
+          "description": "Arisu - a listless, jobless and video-game-obsessed young man - suddenly finds himself in a strange, emptied-out version of Tokyo in which he and his friends must compete in dangerous games in order to survive.",
+          "genres": [
+            "Action",
+            "Drama",
+            "Horror"
+          ]
+        },
+        {
+          "id": "tt6611916",
+          "type": "series",
+          "name": "Kingdom",
+          "poster": "https://images.metahub.space/poster/small/tt6611916/img",
+          "background": "https://images.metahub.space/background/medium/tt6611916/img",
+          "releaseInfo": "2019–2020",
+          "imdbRating": "8.3",
+          "description": "While strange rumors about their ill King grip a kingdom, the crown prince becomes their only hope against a mysterious plague overtaking the land.",
+          "genres": [
+            "Action",
+            "Drama",
+            "Horror"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foreign-movies",
+      "type": "movie",
+      "name": "أفلام أجنبية",
+      "items": [
+        {
+          "id": "tt6751668",
+          "type": "movie",
+          "name": "Parasite",
+          "poster": "https://images.metahub.space/poster/small/tt6751668/img",
+          "background": "https://images.metahub.space/background/medium/tt6751668/img",
+          "releaseInfo": "2019",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0443706",
+          "type": "movie",
+          "name": "Zodiac",
+          "poster": "https://images.metahub.space/poster/small/tt0443706/img",
+          "background": "https://images.metahub.space/background/medium/tt0443706/img",
+          "releaseInfo": "2007",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt1305806",
+          "type": "movie",
+          "name": "The Secret in Their Eyes",
+          "poster": "https://images.metahub.space/poster/small/tt1305806/img",
+          "background": "https://images.metahub.space/background/medium/tt1305806/img",
+          "releaseInfo": "2009",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt1568346",
+          "type": "movie",
+          "name": "The Girl with the Dragon Tattoo",
+          "poster": "https://images.metahub.space/poster/small/tt1568346/img",
+          "background": "https://images.metahub.space/background/medium/tt1568346/img",
+          "releaseInfo": "2011",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt7888964",
+          "type": "movie",
+          "name": "Nobody",
+          "poster": "https://images.metahub.space/poster/small/tt7888964/img",
+          "background": "https://images.metahub.space/background/medium/tt7888964/img",
+          "releaseInfo": "2021",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0816692",
+          "type": "movie",
+          "name": "Interstellar",
+          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
+          "background": "https://images.metahub.space/background/medium/tt0816692/img",
+          "releaseInfo": "2014",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0111161",
+          "type": "movie",
+          "name": "The Shawshank Redemption",
+          "poster": "https://images.metahub.space/poster/small/tt0111161/img",
+          "background": "https://images.metahub.space/background/medium/tt0111161/img",
+          "releaseInfo": "1994",
+          "imdbRating": "9.3",
+          "description": "After a banker is sentenced to life in Shawshank Prison, he forms an unlikely friendship with a seasoned inmate and clings to hope amid cruelty and corruption.",
+          "genres": [
+            "Drama"
+          ]
+        },
+        {
+          "id": "tt0068646",
+          "type": "movie",
+          "name": "The Godfather",
+          "poster": "https://images.metahub.space/poster/small/tt0068646/img",
+          "background": "https://images.metahub.space/background/medium/tt0068646/img",
+          "releaseInfo": "1972",
+          "imdbRating": "9.2",
+          "description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+          "genres": [
+            "Crime",
+            "Drama"
+          ]
+        },
+        {
+          "id": "tt0468569",
+          "type": "movie",
+          "name": "The Dark Knight",
+          "poster": "https://images.metahub.space/poster/small/tt0468569/img",
+          "background": "https://images.metahub.space/background/medium/tt0468569/img",
+          "releaseInfo": "2008",
+          "imdbRating": "9.1",
+          "description": "When a menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman, James Gordon and Harvey Dent must work together to put an end to the madness.",
+          "genres": [
+            "Crime",
+            "Thriller"
+          ]
+        },
+        {
+          "id": "tt0110912",
+          "type": "movie",
+          "name": "Pulp Fiction",
+          "poster": "https://images.metahub.space/poster/small/tt0110912/img",
+          "background": "https://images.metahub.space/background/medium/tt0110912/img",
+          "releaseInfo": "1994",
+          "imdbRating": "8.8",
+          "description": "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+          "genres": [
+            "Crime",
+            "Drama"
+          ]
+        },
+        {
+          "id": "tt1375666",
+          "type": "movie",
+          "name": "Inception",
+          "poster": "https://images.metahub.space/poster/small/tt1375666/img",
+          "background": "https://images.metahub.space/background/medium/tt1375666/img",
+          "releaseInfo": "2010",
+          "imdbRating": "8.8",
+          "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a CEO, but his tragic past may doom the project and his team to disaster.",
+          "genres": [
+            "Adventure",
+            "Sci-Fi",
+            "Thriller"
+          ]
+        },
+        {
+          "id": "tt0114369",
+          "type": "movie",
+          "name": "Seven",
+          "poster": "https://images.metahub.space/poster/small/tt0114369/img",
+          "background": "https://images.metahub.space/background/medium/tt0114369/img",
+          "releaseInfo": "1995",
+          "imdbRating": "8.6",
+          "description": "Two detectives try to track down a serial killer who chooses his victims based on the Seven Deadly Sins.",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ]
+        },
+        {
+          "id": "tt0137523",
+          "type": "movie",
+          "name": "Fight Club",
+          "poster": "https://images.metahub.space/poster/small/tt0137523/img",
+          "background": "https://images.metahub.space/background/medium/tt0137523/img",
+          "releaseInfo": "1999",
+          "imdbRating": "8.8",
+          "description": "An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into much more.",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ]
+        },
+        {
+          "id": "tt2267998",
+          "type": "movie",
+          "name": "Gone Girl",
+          "poster": "https://images.metahub.space/poster/small/tt2267998/img",
+          "background": "https://images.metahub.space/background/medium/tt2267998/img",
+          "releaseInfo": "2014",
+          "imdbRating": "8.1",
+          "description": "The husband of a missing woman becomes the main suspect in her disappearance.",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Thriller"
+          ]
+        },
+        {
+          "id": "tt2582782",
+          "type": "movie",
+          "name": "Hell or High Water",
+          "poster": "https://images.metahub.space/poster/small/tt2582782/img",
+          "background": "https://images.metahub.space/background/medium/tt2582782/img",
+          "releaseInfo": "2016",
+          "imdbRating": "7.6",
+          "description": "A divorced father and his ex-con brother plan a series of heists against the bank that's about to foreclose on their family ranch.",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ]
+        },
+        {
+          "id": "tt5013056",
+          "type": "movie",
+          "name": "Dunkirk",
+          "poster": "https://images.metahub.space/poster/small/tt5013056/img",
+          "background": "https://images.metahub.space/background/medium/tt5013056/img",
+          "releaseInfo": "2017",
+          "imdbRating": "7.8",
+          "description": "Allied soldiers from Belgium, the British Commonwealth and Empire, and France are surrounded by the German Army and evacuated during a fierce battle in World War II.",
+          "genres": [
+            "Action",
+            "Drama",
+            "History"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "all-movies",
+      "type": "movie",
+      "name": "الكل — أفلام",
+      "items": [
+        {
+          "id": "tt0081059",
+          "type": "movie",
+          "name": "Lion of the Desert",
+          "poster": "https://images.metahub.space/poster/small/tt0081059/img",
+          "background": "https://images.metahub.space/background/medium/tt0081059/img",
+          "releaseInfo": "1980",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0051390",
+          "type": "movie",
+          "name": "Cairo Station",
+          "poster": "https://images.metahub.space/poster/small/tt0051390/img",
+          "background": "https://images.metahub.space/background/medium/tt0051390/img",
+          "releaseInfo": "1958",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0077751",
+          "type": "movie",
+          "name": "Alexandria... Why?",
+          "poster": "https://images.metahub.space/poster/small/tt0077751/img",
+          "background": "https://images.metahub.space/background/medium/tt0077751/img",
+          "releaseInfo": "1979",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0445620",
+          "type": "movie",
+          "name": "Paradise Now",
+          "poster": "https://images.metahub.space/poster/small/tt0445620/img",
+          "background": "https://images.metahub.space/background/medium/tt0445620/img",
+          "releaseInfo": "2005",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt2258858",
+          "type": "movie",
+          "name": "Wadjda",
+          "poster": "https://images.metahub.space/poster/small/tt2258858/img",
+          "background": "https://images.metahub.space/background/medium/tt2258858/img",
+          "releaseInfo": "2012",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt8267604",
+          "type": "movie",
+          "name": "Capernaum",
+          "poster": "https://images.metahub.space/poster/small/tt8267604/img",
+          "background": "https://images.metahub.space/background/medium/tt8267604/img",
+          "releaseInfo": "2018",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt1032856",
+          "type": "movie",
+          "name": "The Band's Visit",
+          "poster": "https://images.metahub.space/poster/small/tt1032856/img",
+          "background": "https://images.metahub.space/background/medium/tt1032856/img",
+          "releaseInfo": "2007",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt5424898",
+          "type": "movie",
+          "name": "In the Last Days of the City",
+          "poster": "https://images.metahub.space/poster/small/tt5424898/img",
+          "background": "https://images.metahub.space/background/medium/tt5424898/img",
+          "releaseInfo": "2016",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt6953076",
+          "type": "movie",
+          "name": "Sheikh Jackson",
+          "poster": "https://images.metahub.space/poster/small/tt6953076/img",
+          "background": "https://images.metahub.space/background/medium/tt6953076/img",
+          "releaseInfo": "2017",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt10077998",
+          "type": "movie",
+          "name": "The Unknown Saint",
+          "poster": "https://images.metahub.space/poster/small/tt10077998/img",
+          "background": "https://images.metahub.space/background/medium/tt10077998/img",
+          "releaseInfo": "2019",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0074896",
+          "type": "movie",
+          "name": "The Message",
+          "poster": "https://images.metahub.space/poster/small/tt0074896/img",
+          "background": "https://images.metahub.space/background/medium/tt0074896/img",
+          "releaseInfo": "1977",
+          "imdbRating": "8.1",
+          "description": "Historical fresco recounting the life and times of the Prophet Mohammed, the last of the Abrahamic religion, in the sense that, according to Islam, he completed and sealed the monotheistic revelation made to Abraham.",
+          "genres": [
+            "Biography",
+            "Drama",
+            "History"
+          ]
+        },
+        {
+          "id": "tt6751668",
+          "type": "movie",
+          "name": "Parasite",
+          "poster": "https://images.metahub.space/poster/small/tt6751668/img",
+          "background": "https://images.metahub.space/background/medium/tt6751668/img",
+          "releaseInfo": "2019",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0443706",
+          "type": "movie",
+          "name": "Zodiac",
+          "poster": "https://images.metahub.space/poster/small/tt0443706/img",
+          "background": "https://images.metahub.space/background/medium/tt0443706/img",
+          "releaseInfo": "2007",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt1305806",
+          "type": "movie",
+          "name": "The Secret in Their Eyes",
+          "poster": "https://images.metahub.space/poster/small/tt1305806/img",
+          "background": "https://images.metahub.space/background/medium/tt1305806/img",
+          "releaseInfo": "2009",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt1568346",
+          "type": "movie",
+          "name": "The Girl with the Dragon Tattoo",
+          "poster": "https://images.metahub.space/poster/small/tt1568346/img",
+          "background": "https://images.metahub.space/background/medium/tt1568346/img",
+          "releaseInfo": "2011",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt7888964",
+          "type": "movie",
+          "name": "Nobody",
+          "poster": "https://images.metahub.space/poster/small/tt7888964/img",
+          "background": "https://images.metahub.space/background/medium/tt7888964/img",
+          "releaseInfo": "2021",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0816692",
+          "type": "movie",
+          "name": "Interstellar",
+          "poster": "https://images.metahub.space/poster/small/tt0816692/img",
+          "background": "https://images.metahub.space/background/medium/tt0816692/img",
+          "releaseInfo": "2014",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0111161",
+          "type": "movie",
+          "name": "The Shawshank Redemption",
+          "poster": "https://images.metahub.space/poster/small/tt0111161/img",
+          "background": "https://images.metahub.space/background/medium/tt0111161/img",
+          "releaseInfo": "1994",
+          "imdbRating": "9.3",
+          "description": "After a banker is sentenced to life in Shawshank Prison, he forms an unlikely friendship with a seasoned inmate and clings to hope amid cruelty and corruption.",
+          "genres": [
+            "Drama"
+          ]
+        },
+        {
+          "id": "tt0068646",
+          "type": "movie",
+          "name": "The Godfather",
+          "poster": "https://images.metahub.space/poster/small/tt0068646/img",
+          "background": "https://images.metahub.space/background/medium/tt0068646/img",
+          "releaseInfo": "1972",
+          "imdbRating": "9.2",
+          "description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+          "genres": [
+            "Crime",
+            "Drama"
+          ]
+        },
+        {
+          "id": "tt0468569",
+          "type": "movie",
+          "name": "The Dark Knight",
+          "poster": "https://images.metahub.space/poster/small/tt0468569/img",
+          "background": "https://images.metahub.space/background/medium/tt0468569/img",
+          "releaseInfo": "2008",
+          "imdbRating": "9.1",
+          "description": "When a menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman, James Gordon and Harvey Dent must work together to put an end to the madness.",
+          "genres": [
+            "Crime",
+            "Thriller"
+          ]
+        },
+        {
+          "id": "tt0110912",
+          "type": "movie",
+          "name": "Pulp Fiction",
+          "poster": "https://images.metahub.space/poster/small/tt0110912/img",
+          "background": "https://images.metahub.space/background/medium/tt0110912/img",
+          "releaseInfo": "1994",
+          "imdbRating": "8.8",
+          "description": "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+          "genres": [
+            "Crime",
+            "Drama"
+          ]
+        },
+        {
+          "id": "tt1375666",
+          "type": "movie",
+          "name": "Inception",
+          "poster": "https://images.metahub.space/poster/small/tt1375666/img",
+          "background": "https://images.metahub.space/background/medium/tt1375666/img",
+          "releaseInfo": "2010",
+          "imdbRating": "8.8",
+          "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a CEO, but his tragic past may doom the project and his team to disaster.",
+          "genres": [
+            "Adventure",
+            "Sci-Fi",
+            "Thriller"
+          ]
+        },
+        {
+          "id": "tt0114369",
+          "type": "movie",
+          "name": "Seven",
+          "poster": "https://images.metahub.space/poster/small/tt0114369/img",
+          "background": "https://images.metahub.space/background/medium/tt0114369/img",
+          "releaseInfo": "1995",
+          "imdbRating": "8.6",
+          "description": "Two detectives try to track down a serial killer who chooses his victims based on the Seven Deadly Sins.",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+          ]
+        },
+        {
+          "id": "tt0137523",
+          "type": "movie",
+          "name": "Fight Club",
+          "poster": "https://images.metahub.space/poster/small/tt0137523/img",
+          "background": "https://images.metahub.space/background/medium/tt0137523/img",
+          "releaseInfo": "1999",
+          "imdbRating": "8.8",
+          "description": "An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into much more.",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ]
+        },
+        {
+          "id": "tt2267998",
+          "type": "movie",
+          "name": "Gone Girl",
+          "poster": "https://images.metahub.space/poster/small/tt2267998/img",
+          "background": "https://images.metahub.space/background/medium/tt2267998/img",
+          "releaseInfo": "2014",
+          "imdbRating": "8.1",
+          "description": "The husband of a missing woman becomes the main suspect in her disappearance.",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Thriller"
+          ]
+        },
+        {
+          "id": "tt2582782",
+          "type": "movie",
+          "name": "Hell or High Water",
+          "poster": "https://images.metahub.space/poster/small/tt2582782/img",
+          "background": "https://images.metahub.space/background/medium/tt2582782/img",
+          "releaseInfo": "2016",
+          "imdbRating": "7.6",
+          "description": "A divorced father and his ex-con brother plan a series of heists against the bank that's about to foreclose on their family ranch.",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ]
+        },
+        {
+          "id": "tt5013056",
+          "type": "movie",
+          "name": "Dunkirk",
+          "poster": "https://images.metahub.space/poster/small/tt5013056/img",
+          "background": "https://images.metahub.space/background/medium/tt5013056/img",
+          "releaseInfo": "2017",
+          "imdbRating": "7.8",
+          "description": "Allied soldiers from Belgium, the British Commonwealth and Empire, and France are surrounded by the German Army and evacuated during a fierce battle in World War II.",
+          "genres": [
+            "Action",
+            "Drama",
+            "History"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "all-series",
+      "type": "series",
+      "name": "الكل — مسلسلات",
+      "items": [
+        {
+          "id": "tt7035576",
+          "type": "series",
+          "name": "Al Hayba",
+          "poster": "https://images.metahub.space/poster/small/tt7035576/img",
+          "background": "https://images.metahub.space/background/medium/tt7035576/img",
+          "releaseInfo": "2017",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt12432642",
+          "type": "series",
+          "name": "Finding Ola",
+          "poster": "https://images.metahub.space/poster/small/tt12432642/img",
+          "background": "https://images.metahub.space/background/medium/tt12432642/img",
+          "releaseInfo": "2022",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt11874140",
+          "type": "series",
+          "name": "Blood Oath",
+          "poster": "https://images.metahub.space/poster/small/tt11874140/img",
+          "background": "https://images.metahub.space/background/medium/tt11874140/img",
+          "releaseInfo": "2020",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt4195264",
+          "type": "series",
+          "name": "Five Brothers",
+          "poster": "https://images.metahub.space/poster/small/tt4195264/img",
+          "background": "https://images.metahub.space/background/medium/tt4195264/img",
+          "releaseInfo": "2015",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt7046200",
+          "type": "series",
+          "name": "Haza Al Masaa: Later Tonight",
+          "poster": "https://images.metahub.space/poster/small/tt7046200/img",
+          "background": "https://images.metahub.space/background/medium/tt7046200/img",
+          "releaseInfo": "2017",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt6221482",
+          "type": "series",
+          "name": "Nelly and Sherihan",
+          "poster": "https://images.metahub.space/poster/small/tt6221482/img",
+          "background": "https://images.metahub.space/background/medium/tt6221482/img",
+          "releaseInfo": "2016",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt10312958",
+          "type": "series",
+          "name": "The Writer",
+          "poster": "https://images.metahub.space/poster/small/tt10312958/img",
+          "background": "https://images.metahub.space/background/medium/tt10312958/img",
+          "releaseInfo": "2019",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt4320258",
+          "type": "series",
+          "name": "Resurrection: Ertugrul",
+          "poster": "https://images.metahub.space/poster/small/tt4320258/img",
+          "background": "https://images.metahub.space/background/medium/tt4320258/img",
+          "releaseInfo": "2014",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt1848220",
+          "type": "series",
+          "name": "The Magnificent Century",
+          "poster": "https://images.metahub.space/poster/small/tt1848220/img",
+          "background": "https://images.metahub.space/background/medium/tt1848220/img",
+          "releaseInfo": "2011",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt5133998",
+          "type": "series",
+          "name": "Endless Love",
+          "poster": "https://images.metahub.space/poster/small/tt5133998/img",
+          "background": "https://images.metahub.space/background/medium/tt5133998/img",
+          "releaseInfo": "2015",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt7431994",
+          "type": "series",
+          "name": "The Pit",
+          "poster": "https://images.metahub.space/poster/small/tt7431994/img",
+          "background": "https://images.metahub.space/background/medium/tt7431994/img",
+          "releaseInfo": "2017",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt7668518",
+          "type": "series",
+          "name": "The Protector",
+          "poster": "https://images.metahub.space/poster/small/tt7668518/img",
+          "background": "https://images.metahub.space/background/medium/tt7668518/img",
+          "releaseInfo": "2018",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt11301642",
+          "type": "series",
+          "name": "Ethos",
+          "poster": "https://images.metahub.space/poster/small/tt11301642/img",
+          "background": "https://images.metahub.space/background/medium/tt11301642/img",
+          "releaseInfo": "2020",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt11961378",
+          "type": "series",
+          "name": "Fatma",
+          "poster": "https://images.metahub.space/poster/small/tt11961378/img",
+          "background": "https://images.metahub.space/background/medium/tt11961378/img",
+          "releaseInfo": "2021",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt2560140",
+          "type": "series",
+          "name": "Attack on Titan",
+          "poster": "https://images.metahub.space/poster/small/tt2560140/img",
+          "background": "https://images.metahub.space/background/medium/tt2560140/img",
+          "releaseInfo": "2013",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0877057",
+          "type": "series",
+          "name": "Death Note",
+          "poster": "https://images.metahub.space/poster/small/tt0877057/img",
+          "background": "https://images.metahub.space/background/medium/tt0877057/img",
+          "releaseInfo": "2006",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt1355642",
+          "type": "series",
+          "name": "Fullmetal Alchemist: Brotherhood",
+          "poster": "https://images.metahub.space/poster/small/tt1355642/img",
+          "background": "https://images.metahub.space/background/medium/tt1355642/img",
+          "releaseInfo": "2009",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0409591",
+          "type": "series",
+          "name": "Naruto",
+          "poster": "https://images.metahub.space/poster/small/tt0409591/img",
+          "background": "https://images.metahub.space/background/medium/tt0409591/img",
+          "releaseInfo": "2002",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt12343534",
+          "type": "series",
+          "name": "Jujutsu Kaisen",
+          "poster": "https://images.metahub.space/poster/small/tt12343534/img",
+          "background": "https://images.metahub.space/background/medium/tt12343534/img",
+          "releaseInfo": "2020",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0105968",
+          "type": "series",
+          "name": "Case Closed",
+          "poster": "https://images.metahub.space/poster/small/tt0105968/img",
+          "background": "https://images.metahub.space/background/medium/tt0105968/img",
+          "releaseInfo": "1993",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0213338",
+          "type": "series",
+          "name": "Cowboy Bebop",
+          "poster": "https://images.metahub.space/poster/small/tt0213338/img",
+          "background": "https://images.metahub.space/background/medium/tt0213338/img",
+          "releaseInfo": "1998",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt1910272",
+          "type": "series",
+          "name": "Steins; Gate",
+          "poster": "https://images.metahub.space/poster/small/tt1910272/img",
+          "background": "https://images.metahub.space/background/medium/tt1910272/img",
+          "releaseInfo": "2011",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt2098220",
+          "type": "series",
+          "name": "Hunter X Hunter",
+          "poster": "https://images.metahub.space/poster/small/tt2098220/img",
+          "background": "https://images.metahub.space/background/medium/tt2098220/img",
+          "releaseInfo": "2011",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt0388629",
+          "type": "series",
+          "name": "One Piece",
+          "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+          "background": "https://images.metahub.space/background/medium/tt0388629/img",
+          "releaseInfo": "1999–",
+          "imdbRating": "9.0",
+          "description": "A spirited young pirate sets sail with a growing crew in search of the legendary One Piece, facing dangerous seas and powerful rivals on his quest to become King of the Pirates.",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ]
+        },
+        {
+          "id": "tt9335498",
+          "type": "series",
+          "name": "Demon Slayer: Kimetsu no Yaiba",
+          "poster": "https://images.metahub.space/poster/small/tt9335498/img",
+          "background": "https://images.metahub.space/background/medium/tt9335498/img",
+          "releaseInfo": "2019–2024",
+          "imdbRating": "8.5",
+          "description": "A family is attacked by demons and only two members survive - Tanjiro and his sister Nezuko, who is turning into a demon slowly. Tanjiro sets out to become a demon slayer to avenge his family and cure his sister.",
+          "genres": [
+            "Animation",
+            "Action",
+            "Adventure"
+          ]
+        },
+        {
+          "id": "tt10919420",
+          "type": "series",
+          "name": "Squid Game",
+          "poster": "https://images.metahub.space/poster/small/tt10919420/img",
+          "background": "https://images.metahub.space/background/medium/tt10919420/img",
+          "releaseInfo": "2021",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt7923710",
+          "type": "series",
+          "name": "My Mister",
+          "poster": "https://images.metahub.space/poster/small/tt7923710/img",
+          "background": "https://images.metahub.space/background/medium/tt7923710/img",
+          "releaseInfo": "2018",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt20869502",
+          "type": "series",
+          "name": "Extraordinary Attorney Woo",
+          "poster": "https://images.metahub.space/poster/small/tt20869502/img",
+          "background": "https://images.metahub.space/background/medium/tt20869502/img",
+          "releaseInfo": "2022",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt13433812",
+          "type": "series",
+          "name": "Vincenzo",
+          "poster": "https://images.metahub.space/poster/small/tt13433812/img",
+          "background": "https://images.metahub.space/background/medium/tt13433812/img",
+          "releaseInfo": "2021",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt11239552",
+          "type": "series",
+          "name": "Itaewon Class",
+          "poster": "https://images.metahub.space/poster/small/tt11239552/img",
+          "background": "https://images.metahub.space/background/medium/tt11239552/img",
+          "releaseInfo": "2020",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt11769304",
+          "type": "series",
+          "name": "Hospital Playlist",
+          "poster": "https://images.metahub.space/poster/small/tt11769304/img",
+          "background": "https://images.metahub.space/background/medium/tt11769304/img",
+          "releaseInfo": "2020",
+          "imdbRating": null,
+          "description": null,
+          "genres": null
+        },
+        {
+          "id": "tt10850932",
+          "type": "series",
+          "name": "Crash Landing on You",
+          "poster": "https://images.metahub.space/poster/small/tt10850932/img",
+          "background": "https://images.metahub.space/background/medium/tt10850932/img",
+          "releaseInfo": "2019–2020",
+          "imdbRating": "8.7",
+          "description": "The absolute top secret love story of a chaebol heiress who made an emergency landing in North Korea because of a paragliding accident and a North Korean special officer who falls in love with her and who is hiding and protecting ...",
+          "genres": [
+            "Adventure",
+            "Comedy",
+            "Drama"
+          ]
+        },
+        {
+          "id": "tt10795658",
+          "type": "series",
+          "name": "Alice in Borderland",
+          "poster": "https://images.metahub.space/poster/small/tt10795658/img",
+          "background": "https://images.metahub.space/background/medium/tt10795658/img",
+          "releaseInfo": "2020–2025",
+          "imdbRating": "7.8",
+          "description": "Arisu - a listless, jobless and video-game-obsessed young man - suddenly finds himself in a strange, emptied-out version of Tokyo in which he and his friends must compete in dangerous games in order to survive.",
+          "genres": [
+            "Action",
+            "Drama",
+            "Horror"
+          ]
+        },
+        {
+          "id": "tt6611916",
+          "type": "series",
+          "name": "Kingdom",
+          "poster": "https://images.metahub.space/poster/small/tt6611916/img",
+          "background": "https://images.metahub.space/background/medium/tt6611916/img",
+          "releaseInfo": "2019–2020",
+          "imdbRating": "8.3",
+          "description": "While strange rumors about their ill King grip a kingdom, the crown prince becomes their only hope against a mysterious plague overtaking the land.",
+          "genres": [
+            "Action",
+            "Drama",
+            "Horror"
+          ]
+        }
+      ]
+    }
+  ]
+}
