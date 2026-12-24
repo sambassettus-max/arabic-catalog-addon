@@ -1,6 +1,6 @@
 {
   "name": "arabic-catalog-addon",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Legal Arabic catalog addon for Stremio (catalog/meta only, no streams)",
   "main": "dist/index.js",
   "engines": {
@@ -9,7 +9,8 @@
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
-    "dev": "tsx watch src/index.ts"
+    "dev": "tsx watch src/index.ts",
+    "test": "tsx --test tests/*.test.ts"
   },
   "dependencies": {
     "express": "^4.19.2",
