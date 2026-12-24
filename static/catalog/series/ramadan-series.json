@@ -1,0 +1,36 @@
+{
+  "metas": [
+    {
+      "id": "tt7035576",
+      "type": "series",
+      "name": "Al Hayba",
+      "poster": "https://images.metahub.space/poster/small/tt7035576/img",
+      "background": "https://images.metahub.space/background/medium/tt7035576/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt7046200",
+      "type": "series",
+      "name": "Haza Al Masaa: Later Tonight",
+      "poster": "https://images.metahub.space/poster/small/tt7046200/img",
+      "background": "https://images.metahub.space/background/medium/tt7046200/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt6221482",
+      "type": "series",
+      "name": "Nelly and Sherihan",
+      "poster": "https://images.metahub.space/poster/small/tt6221482/img",
+      "background": "https://images.metahub.space/background/medium/tt6221482/img",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt10312958",
+      "type": "series",
+      "name": "The Writer",
+      "poster": "https://images.metahub.space/poster/small/tt10312958/img",
+      "background": "https://images.metahub.space/background/medium/tt10312958/img",
+      "releaseInfo": "2019"
+    }
+  ]
+}

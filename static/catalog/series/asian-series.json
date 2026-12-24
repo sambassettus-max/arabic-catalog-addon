@@ -1,0 +1,97 @@
+{
+  "metas": [
+    {
+      "id": "tt10919420",
+      "type": "series",
+      "name": "Squid Game",
+      "poster": "https://images.metahub.space/poster/small/tt10919420/img",
+      "background": "https://images.metahub.space/background/medium/tt10919420/img",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt7923710",
+      "type": "series",
+      "name": "My Mister",
+      "poster": "https://images.metahub.space/poster/small/tt7923710/img",
+      "background": "https://images.metahub.space/background/medium/tt7923710/img",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt20869502",
+      "type": "series",
+      "name": "Extraordinary Attorney Woo",
+      "poster": "https://images.metahub.space/poster/small/tt20869502/img",
+      "background": "https://images.metahub.space/background/medium/tt20869502/img",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt13433812",
+      "type": "series",
+      "name": "Vincenzo",
+      "poster": "https://images.metahub.space/poster/small/tt13433812/img",
+      "background": "https://images.metahub.space/background/medium/tt13433812/img",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt11239552",
+      "type": "series",
+      "name": "Itaewon Class",
+      "poster": "https://images.metahub.space/poster/small/tt11239552/img",
+      "background": "https://images.metahub.space/background/medium/tt11239552/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt11769304",
+      "type": "series",
+      "name": "Hospital Playlist",
+      "poster": "https://images.metahub.space/poster/small/tt11769304/img",
+      "background": "https://images.metahub.space/background/medium/tt11769304/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt10850932",
+      "type": "series",
+      "name": "Crash Landing on You",
+      "poster": "https://images.metahub.space/poster/small/tt10850932/img",
+      "background": "https://images.metahub.space/background/medium/tt10850932/img",
+      "releaseInfo": "2019–2020",
+      "imdbRating": "8.7",
+      "description": "The absolute top secret love story of a chaebol heiress who made an emergency landing in North Korea because of a paragliding accident and a North Korean special officer who falls in love with her and who is hiding and protecting ...",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt10795658",
+      "type": "series",
+      "name": "Alice in Borderland",
+      "poster": "https://images.metahub.space/poster/small/tt10795658/img",
+      "background": "https://images.metahub.space/background/medium/tt10795658/img",
+      "releaseInfo": "2020–2025",
+      "imdbRating": "7.8",
+      "description": "Arisu - a listless, jobless and video-game-obsessed young man - suddenly finds himself in a strange, emptied-out version of Tokyo in which he and his friends must compete in dangerous games in order to survive.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror"
+      ]
+    },
+    {
+      "id": "tt6611916",
+      "type": "series",
+      "name": "Kingdom",
+      "poster": "https://images.metahub.space/poster/small/tt6611916/img",
+      "background": "https://images.metahub.space/background/medium/tt6611916/img",
+      "releaseInfo": "2019–2020",
+      "imdbRating": "8.3",
+      "description": "While strange rumors about their ill King grip a kingdom, the crown prince becomes their only hope against a mysterious plague overtaking the land.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror"
+      ]
+    }
+  ]
+}

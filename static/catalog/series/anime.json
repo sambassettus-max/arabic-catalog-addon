@@ -1,0 +1,106 @@
+{
+  "metas": [
+    {
+      "id": "tt2560140",
+      "type": "series",
+      "name": "Attack on Titan",
+      "poster": "https://images.metahub.space/poster/small/tt2560140/img",
+      "background": "https://images.metahub.space/background/medium/tt2560140/img",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "tt0877057",
+      "type": "series",
+      "name": "Death Note",
+      "poster": "https://images.metahub.space/poster/small/tt0877057/img",
+      "background": "https://images.metahub.space/background/medium/tt0877057/img",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tt1355642",
+      "type": "series",
+      "name": "Fullmetal Alchemist: Brotherhood",
+      "poster": "https://images.metahub.space/poster/small/tt1355642/img",
+      "background": "https://images.metahub.space/background/medium/tt1355642/img",
+      "releaseInfo": "2009"
+    },
+    {
+      "id": "tt0409591",
+      "type": "series",
+      "name": "Naruto",
+      "poster": "https://images.metahub.space/poster/small/tt0409591/img",
+      "background": "https://images.metahub.space/background/medium/tt0409591/img",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "tt12343534",
+      "type": "series",
+      "name": "Jujutsu Kaisen",
+      "poster": "https://images.metahub.space/poster/small/tt12343534/img",
+      "background": "https://images.metahub.space/background/medium/tt12343534/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt0105968",
+      "type": "series",
+      "name": "Case Closed",
+      "poster": "https://images.metahub.space/poster/small/tt0105968/img",
+      "background": "https://images.metahub.space/background/medium/tt0105968/img",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "tt0213338",
+      "type": "series",
+      "name": "Cowboy Bebop",
+      "poster": "https://images.metahub.space/poster/small/tt0213338/img",
+      "background": "https://images.metahub.space/background/medium/tt0213338/img",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "tt1910272",
+      "type": "series",
+      "name": "Steins; Gate",
+      "poster": "https://images.metahub.space/poster/small/tt1910272/img",
+      "background": "https://images.metahub.space/background/medium/tt1910272/img",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "tt2098220",
+      "type": "series",
+      "name": "Hunter X Hunter",
+      "poster": "https://images.metahub.space/poster/small/tt2098220/img",
+      "background": "https://images.metahub.space/background/medium/tt2098220/img",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "tt0388629",
+      "type": "series",
+      "name": "One Piece",
+      "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+      "background": "https://images.metahub.space/background/medium/tt0388629/img",
+      "releaseInfo": "1999–",
+      "imdbRating": "9.0",
+      "description": "A spirited young pirate sets sail with a growing crew in search of the legendary One Piece, facing dangerous seas and powerful rivals on his quest to become King of the Pirates.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "tt9335498",
+      "type": "series",
+      "name": "Demon Slayer: Kimetsu no Yaiba",
+      "poster": "https://images.metahub.space/poster/small/tt9335498/img",
+      "background": "https://images.metahub.space/background/medium/tt9335498/img",
+      "releaseInfo": "2019–2024",
+      "imdbRating": "8.5",
+      "description": "A family is attacked by demons and only two members survive - Tanjiro and his sister Nezuko, who is turning into a demon slowly. Tanjiro sets out to become a demon slayer to avenge his family and cure his sister.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ]
+    }
+  ]
+}

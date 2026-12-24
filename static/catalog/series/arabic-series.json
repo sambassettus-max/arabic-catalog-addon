@@ -1,0 +1,52 @@
+{
+  "metas": [
+    {
+      "id": "tt7035576",
+      "type": "series",
+      "name": "Al Hayba",
+      "poster": "https://images.metahub.space/poster/small/tt7035576/img",
+      "background": "https://images.metahub.space/background/medium/tt7035576/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt12432642",
+      "type": "series",
+      "name": "Finding Ola",
+      "poster": "https://images.metahub.space/poster/small/tt12432642/img",
+      "background": "https://images.metahub.space/background/medium/tt12432642/img",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt11874140",
+      "type": "series",
+      "name": "Blood Oath",
+      "poster": "https://images.metahub.space/poster/small/tt11874140/img",
+      "background": "https://images.metahub.space/background/medium/tt11874140/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt4195264",
+      "type": "series",
+      "name": "Five Brothers",
+      "poster": "https://images.metahub.space/poster/small/tt4195264/img",
+      "background": "https://images.metahub.space/background/medium/tt4195264/img",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt7046200",
+      "type": "series",
+      "name": "Haza Al Masaa: Later Tonight",
+      "poster": "https://images.metahub.space/poster/small/tt7046200/img",
+      "background": "https://images.metahub.space/background/medium/tt7046200/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt6221482",
+      "type": "series",
+      "name": "Nelly and Sherihan",
+      "poster": "https://images.metahub.space/poster/small/tt6221482/img",
+      "background": "https://images.metahub.space/background/medium/tt6221482/img",
+      "releaseInfo": "2016"
+    }
+  ]
+}

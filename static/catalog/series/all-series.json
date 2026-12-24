@@ -1,0 +1,311 @@
+{
+  "metas": [
+    {
+      "id": "tt7035576",
+      "type": "series",
+      "name": "Al Hayba",
+      "poster": "https://images.metahub.space/poster/small/tt7035576/img",
+      "background": "https://images.metahub.space/background/medium/tt7035576/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt12432642",
+      "type": "series",
+      "name": "Finding Ola",
+      "poster": "https://images.metahub.space/poster/small/tt12432642/img",
+      "background": "https://images.metahub.space/background/medium/tt12432642/img",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt11874140",
+      "type": "series",
+      "name": "Blood Oath",
+      "poster": "https://images.metahub.space/poster/small/tt11874140/img",
+      "background": "https://images.metahub.space/background/medium/tt11874140/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt4195264",
+      "type": "series",
+      "name": "Five Brothers",
+      "poster": "https://images.metahub.space/poster/small/tt4195264/img",
+      "background": "https://images.metahub.space/background/medium/tt4195264/img",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt7046200",
+      "type": "series",
+      "name": "Haza Al Masaa: Later Tonight",
+      "poster": "https://images.metahub.space/poster/small/tt7046200/img",
+      "background": "https://images.metahub.space/background/medium/tt7046200/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt6221482",
+      "type": "series",
+      "name": "Nelly and Sherihan",
+      "poster": "https://images.metahub.space/poster/small/tt6221482/img",
+      "background": "https://images.metahub.space/background/medium/tt6221482/img",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt10312958",
+      "type": "series",
+      "name": "The Writer",
+      "poster": "https://images.metahub.space/poster/small/tt10312958/img",
+      "background": "https://images.metahub.space/background/medium/tt10312958/img",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt4320258",
+      "type": "series",
+      "name": "Resurrection: Ertugrul",
+      "poster": "https://images.metahub.space/poster/small/tt4320258/img",
+      "background": "https://images.metahub.space/background/medium/tt4320258/img",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "tt1848220",
+      "type": "series",
+      "name": "The Magnificent Century",
+      "poster": "https://images.metahub.space/poster/small/tt1848220/img",
+      "background": "https://images.metahub.space/background/medium/tt1848220/img",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "tt5133998",
+      "type": "series",
+      "name": "Endless Love",
+      "poster": "https://images.metahub.space/poster/small/tt5133998/img",
+      "background": "https://images.metahub.space/background/medium/tt5133998/img",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt7431994",
+      "type": "series",
+      "name": "The Pit",
+      "poster": "https://images.metahub.space/poster/small/tt7431994/img",
+      "background": "https://images.metahub.space/background/medium/tt7431994/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt7668518",
+      "type": "series",
+      "name": "The Protector",
+      "poster": "https://images.metahub.space/poster/small/tt7668518/img",
+      "background": "https://images.metahub.space/background/medium/tt7668518/img",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt11301642",
+      "type": "series",
+      "name": "Ethos",
+      "poster": "https://images.metahub.space/poster/small/tt11301642/img",
+      "background": "https://images.metahub.space/background/medium/tt11301642/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt11961378",
+      "type": "series",
+      "name": "Fatma",
+      "poster": "https://images.metahub.space/poster/small/tt11961378/img",
+      "background": "https://images.metahub.space/background/medium/tt11961378/img",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt2560140",
+      "type": "series",
+      "name": "Attack on Titan",
+      "poster": "https://images.metahub.space/poster/small/tt2560140/img",
+      "background": "https://images.metahub.space/background/medium/tt2560140/img",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "tt0877057",
+      "type": "series",
+      "name": "Death Note",
+      "poster": "https://images.metahub.space/poster/small/tt0877057/img",
+      "background": "https://images.metahub.space/background/medium/tt0877057/img",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tt1355642",
+      "type": "series",
+      "name": "Fullmetal Alchemist: Brotherhood",
+      "poster": "https://images.metahub.space/poster/small/tt1355642/img",
+      "background": "https://images.metahub.space/background/medium/tt1355642/img",
+      "releaseInfo": "2009"
+    },
+    {
+      "id": "tt0409591",
+      "type": "series",
+      "name": "Naruto",
+      "poster": "https://images.metahub.space/poster/small/tt0409591/img",
+      "background": "https://images.metahub.space/background/medium/tt0409591/img",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "tt12343534",
+      "type": "series",
+      "name": "Jujutsu Kaisen",
+      "poster": "https://images.metahub.space/poster/small/tt12343534/img",
+      "background": "https://images.metahub.space/background/medium/tt12343534/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt0105968",
+      "type": "series",
+      "name": "Case Closed",
+      "poster": "https://images.metahub.space/poster/small/tt0105968/img",
+      "background": "https://images.metahub.space/background/medium/tt0105968/img",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "tt0213338",
+      "type": "series",
+      "name": "Cowboy Bebop",
+      "poster": "https://images.metahub.space/poster/small/tt0213338/img",
+      "background": "https://images.metahub.space/background/medium/tt0213338/img",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "tt1910272",
+      "type": "series",
+      "name": "Steins; Gate",
+      "poster": "https://images.metahub.space/poster/small/tt1910272/img",
+      "background": "https://images.metahub.space/background/medium/tt1910272/img",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "tt2098220",
+      "type": "series",
+      "name": "Hunter X Hunter",
+      "poster": "https://images.metahub.space/poster/small/tt2098220/img",
+      "background": "https://images.metahub.space/background/medium/tt2098220/img",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "tt0388629",
+      "type": "series",
+      "name": "One Piece",
+      "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+      "background": "https://images.metahub.space/background/medium/tt0388629/img",
+      "releaseInfo": "1999–",
+      "imdbRating": "9.0",
+      "description": "A spirited young pirate sets sail with a growing crew in search of the legendary One Piece, facing dangerous seas and powerful rivals on his quest to become King of the Pirates.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "tt9335498",
+      "type": "series",
+      "name": "Demon Slayer: Kimetsu no Yaiba",
+      "poster": "https://images.metahub.space/poster/small/tt9335498/img",
+      "background": "https://images.metahub.space/background/medium/tt9335498/img",
+      "releaseInfo": "2019–2024",
+      "imdbRating": "8.5",
+      "description": "A family is attacked by demons and only two members survive - Tanjiro and his sister Nezuko, who is turning into a demon slowly. Tanjiro sets out to become a demon slayer to avenge his family and cure his sister.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "tt10919420",
+      "type": "series",
+      "name": "Squid Game",
+      "poster": "https://images.metahub.space/poster/small/tt10919420/img",
+      "background": "https://images.metahub.space/background/medium/tt10919420/img",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt7923710",
+      "type": "series",
+      "name": "My Mister",
+      "poster": "https://images.metahub.space/poster/small/tt7923710/img",
+      "background": "https://images.metahub.space/background/medium/tt7923710/img",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt20869502",
+      "type": "series",
+      "name": "Extraordinary Attorney Woo",
+      "poster": "https://images.metahub.space/poster/small/tt20869502/img",
+      "background": "https://images.metahub.space/background/medium/tt20869502/img",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt13433812",
+      "type": "series",
+      "name": "Vincenzo",
+      "poster": "https://images.metahub.space/poster/small/tt13433812/img",
+      "background": "https://images.metahub.space/background/medium/tt13433812/img",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt11239552",
+      "type": "series",
+      "name": "Itaewon Class",
+      "poster": "https://images.metahub.space/poster/small/tt11239552/img",
+      "background": "https://images.metahub.space/background/medium/tt11239552/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt11769304",
+      "type": "series",
+      "name": "Hospital Playlist",
+      "poster": "https://images.metahub.space/poster/small/tt11769304/img",
+      "background": "https://images.metahub.space/background/medium/tt11769304/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt10850932",
+      "type": "series",
+      "name": "Crash Landing on You",
+      "poster": "https://images.metahub.space/poster/small/tt10850932/img",
+      "background": "https://images.metahub.space/background/medium/tt10850932/img",
+      "releaseInfo": "2019–2020",
+      "imdbRating": "8.7",
+      "description": "The absolute top secret love story of a chaebol heiress who made an emergency landing in North Korea because of a paragliding accident and a North Korean special officer who falls in love with her and who is hiding and protecting ...",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tt10795658",
+      "type": "series",
+      "name": "Alice in Borderland",
+      "poster": "https://images.metahub.space/poster/small/tt10795658/img",
+      "background": "https://images.metahub.space/background/medium/tt10795658/img",
+      "releaseInfo": "2020–2025",
+      "imdbRating": "7.8",
+      "description": "Arisu - a listless, jobless and video-game-obsessed young man - suddenly finds himself in a strange, emptied-out version of Tokyo in which he and his friends must compete in dangerous games in order to survive.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror"
+      ]
+    },
+    {
+      "id": "tt6611916",
+      "type": "series",
+      "name": "Kingdom",
+      "poster": "https://images.metahub.space/poster/small/tt6611916/img",
+      "background": "https://images.metahub.space/background/medium/tt6611916/img",
+      "releaseInfo": "2019–2020",
+      "imdbRating": "8.3",
+      "description": "While strange rumors about their ill King grip a kingdom, the crown prince becomes their only hope against a mysterious plague overtaking the land.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror"
+      ]
+    }
+  ]
+}

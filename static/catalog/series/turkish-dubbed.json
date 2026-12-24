@@ -1,0 +1,60 @@
+{
+  "metas": [
+    {
+      "id": "tt4320258",
+      "type": "series",
+      "name": "Resurrection: Ertugrul",
+      "poster": "https://images.metahub.space/poster/small/tt4320258/img",
+      "background": "https://images.metahub.space/background/medium/tt4320258/img",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "tt1848220",
+      "type": "series",
+      "name": "The Magnificent Century",
+      "poster": "https://images.metahub.space/poster/small/tt1848220/img",
+      "background": "https://images.metahub.space/background/medium/tt1848220/img",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "tt5133998",
+      "type": "series",
+      "name": "Endless Love",
+      "poster": "https://images.metahub.space/poster/small/tt5133998/img",
+      "background": "https://images.metahub.space/background/medium/tt5133998/img",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt7431994",
+      "type": "series",
+      "name": "The Pit",
+      "poster": "https://images.metahub.space/poster/small/tt7431994/img",
+      "background": "https://images.metahub.space/background/medium/tt7431994/img",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt7668518",
+      "type": "series",
+      "name": "The Protector",
+      "poster": "https://images.metahub.space/poster/small/tt7668518/img",
+      "background": "https://images.metahub.space/background/medium/tt7668518/img",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt11301642",
+      "type": "series",
+      "name": "Ethos",
+      "poster": "https://images.metahub.space/poster/small/tt11301642/img",
+      "background": "https://images.metahub.space/background/medium/tt11301642/img",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt11961378",
+      "type": "series",
+      "name": "Fatma",
+      "poster": "https://images.metahub.space/poster/small/tt11961378/img",
+      "background": "https://images.metahub.space/background/medium/tt11961378/img",
+      "releaseInfo": "2021"
+    }
+  ]
+}
