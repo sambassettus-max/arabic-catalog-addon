@@ -1,0 +1,66 @@
+{
+  "id": "community.arabic-catalog",
+  "version": "1.0.0",
+  "name": "Arabic Catalog | الكتالوج العربي",
+  "description": "Arabic movies and series catalog with Ramadan, Turkish dubbed, anime and Asian rows. Catalog only, no streams.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "arabic-movies",
+      "name": "أفلام عربية"
+    },
+    {
+      "type": "series",
+      "id": "arabic-series",
+      "name": "مسلسلات عربية"
+    },
+    {
+      "type": "series",
+      "id": "ramadan-series",
+      "name": "مسلسلات رمضان"
+    },
+    {
+      "type": "series",
+      "id": "turkish-dubbed",
+      "name": "مسلسلات تركية مدبلجة"
+    },
+    {
+      "type": "series",
+      "id": "anime",
+      "name": "أنمي"
+    },
+    {
+      "type": "series",
+      "id": "asian-series",
+      "name": "مسلسلات آسيوية"
+    },
+    {
+      "type": "movie",
+      "id": "foreign-movies",
+      "name": "أفلام أجنبية"
+    },
+    {
+      "type": "movie",
+      "id": "all-movies",
+      "name": "الكل — أفلام"
+    },
+    {
+      "type": "series",
+      "id": "all-series",
+      "name": "الكل — مسلسلات"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false
+  }
+}
